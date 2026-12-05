@@ -1,0 +1,38 @@
+[
+  {
+    "day": "Понедельник",
+    "time": "10:00–11:30",
+    "name": "День низа",
+    "url": "workout.html#workout"
+  },
+  {
+    "day": "Вторник",
+    "time": "7:00–8:30",
+    "name": "Плавание",
+    "url": "workout.html#swimming"
+  },
+  {
+    "day": "Среда",
+    "time": "18:00–19:30",
+    "name": "День калистеники",
+    "url": "workout.html#calisthenics"
+  },
+  {
+    "day": "Четверг",
+    "time": "7:00–8:30",
+    "name": "Плавание",
+    "url": "workout.html#swimming"
+  },
+  {
+    "day": "Пятница",
+    "time": "10:00–11:30",
+    "name": "День низа",
+    "url": "workout.html#workout"
+  },
+  {
+    "day": "Суббота",
+    "time": "14:00–17:00",
+    "name": "Кайтинг",
+    "url": "other.html#kiting"
+  }
+]
